@@ -25,14 +25,15 @@ jobs:
         with:
           context: ./backend
           push: true
-          tags: swathisgit/todoapp-backend:latest
+          tags: pavithraramesh2005/fullstack-app-backend:latest
 
       - name: Build and push frontend
         uses: docker/build-push-action@v6
         with:
           context: ./frontend
           push: true
-          tags: swathisgit/todoapp-frontend:latest
+          tags: pavithraramesh2005/fullstack-app-frontend:latest
+
 
   deploy:
     needs: build-and-push
